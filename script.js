@@ -48,6 +48,12 @@ function handleCellClick(event) {
     return;
   }
 
+  if (!boardState.includes("")) {
+    gameActive = false;
+    statusText.textContent = "It's a draw!";
+    return;
+  }
+
   currentPlayer = currentPlayer === "X" ? "O" : "X";
   statusText.textContent = `Player ${currentPlayer}'s turn`;
 }
