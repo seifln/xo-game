@@ -120,3 +120,40 @@ h1 {
     font-size: 2rem;
   }
 }
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.score-card {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 10px 8px;
+}
+
+.score-card span {
+  display: block;
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.score-card strong {
+  font-size: 1.4rem;
+}
+
+.score-card.x strong {
+  color: #38bdf8;
+}
+
+.score-card.o strong {
+  color: #f472b6;
+}
+
+.score-card.draw strong {
+  color: #cbd5e1;
+}
