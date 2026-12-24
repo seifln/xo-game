@@ -40,6 +40,14 @@ function handleCellClick(event) {
   cell.classList.add(currentPlayer.toLowerCase());
   cell.disabled = true;
 
+  const winningLine = getWinningLine();
+  if (winningLine) {
+    gameActive = false;
+    winningLine.forEach((i) => cells[i].classList.add("win"));
+    statusText.textContent = `Player ${currentPlayer} wins!`;
+    return;
+  }
+
   currentPlayer = currentPlayer === "X" ? "O" : "X";
   statusText.textContent = `Player ${currentPlayer}'s turn`;
 }
