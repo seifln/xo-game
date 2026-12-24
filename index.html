@@ -11,6 +11,20 @@
 <body>
   <main class="container">
     <h1>XO Game</h1>
+    <div class="scoreboard">
+      <div class="score-card x">
+        <span>Player X</span>
+        <strong id="score-x">0</strong>
+      </div>
+      <div class="score-card draw">
+        <span>Draws</span>
+        <strong id="score-draw">0</strong>
+      </div>
+      <div class="score-card o">
+        <span>Player O</span>
+        <strong id="score-o">0</strong>
+      </div>
+    </div>
     <p id="status" class="status">Player X's turn</p>
     <div id="board" class="board" role="grid" aria-label="Tic Tac Toe Board">
       <button class="cell" data-index="0" aria-label="Cell 1"></button>
@@ -25,6 +39,7 @@
     </div>
     <div class="controls">
       <button id="restart-btn" class="btn">Restart Round</button>
+      <button id="reset-score-btn" class="btn btn-secondary">Reset Scores</button>
     </div>
   </main>
   <script src="script.js"></script>
