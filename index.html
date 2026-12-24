@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>XO Game — Tic-Tac-Toe</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <main class="container">
     <h1>XO Game</h1>
+    <p id="status" class="status">Player X's turn</p>
     <div id="board" class="board" role="grid" aria-label="Tic Tac Toe Board">
       <button class="cell" data-index="0" aria-label="Cell 1"></button>
       <button class="cell" data-index="1" aria-label="Cell 2"></button>
@@ -20,7 +23,11 @@
       <button class="cell" data-index="7" aria-label="Cell 8"></button>
       <button class="cell" data-index="8" aria-label="Cell 9"></button>
     </div>
+    <div class="controls">
+      <button id="restart-btn" class="btn">Restart Round</button>
+    </div>
   </main>
   <script src="script.js"></script>
 </body>
+
 </html>
